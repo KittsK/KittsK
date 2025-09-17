@@ -1,16 +1,17 @@
-## Hi there 👋
+## Hello there... 👋
 
-<!--
-**KittsK/KittsK** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+##  🚀 About Me
+- A Biotechnology and Molecular Biology graduate focused on applying data analysis and AI/ML techniques to enhance research in biology. 
 
-Here are some ideas to get you started:
+- 🔭 I’m currently working on predictive modeling using advanced machine learning techniques
+ 
+- 🌱 I’m currently learning data science and machine learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 👯 I’m looking to collaborate on data science and machine learning projects
+
+- 💬 Ask me about molecular biology, genetics
+  
+- 📫 How to reach me: kittskikumu.kk@gmail.com
+
+- ⚡ Fun fact: I can name every Formula 1 world champion from 1950 to date
+
